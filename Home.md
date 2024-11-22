@@ -103,4 +103,4 @@ To be documented.
 
 ## 👥 Contributing
 
-The steps for contributing to the project are described in the file [CONTRIBUTING.md](https://github.com/EIP-TEK89/trio-signo-fullstack/blob/main/Contributing.md).
+The steps for contributing to the project are described in the wiki [CONTRIBUTING](Contributing).
