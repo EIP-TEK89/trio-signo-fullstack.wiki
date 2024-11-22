@@ -5,7 +5,7 @@
 3. [Configure the database]()
 4. [Start the project]()
 
-# 1. Clone the repository
+# Clone the repository
 
 ```bash
 git clone https://github.com/EIP-TEK89/trio-signo-fullstack.git
