@@ -1,15 +1,22 @@
 ## Content
 
 1. [Clone the repository]()
-2. [Install dependencies]()
-3. [Configure the database]()
-4. [Start the project]()
+2. [Refresh submodule]()
+3. [Install dependencies]()
+4. [Configure the database]()
+5. [Start the project]()
 
 ## Clone the repository
 
 ```bash
 git clone https://github.com/EIP-TEK89/trio-signo-fullstack.git
 cd trio-signo-fullstack
+```
+
+## Refresh submodule
+
+```bash
+./update_submodules.sh
 ```
 
 ## Install dependencies
