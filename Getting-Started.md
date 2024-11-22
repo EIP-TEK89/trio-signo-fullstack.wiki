@@ -1,34 +1,34 @@
-# Content
+## Content
 
 1. [Clone the repository]()
 2. [Install dependencies]()
 3. [Configure the database]()
 4. [Start the project]()
 
-# Clone the repository
+## Clone the repository
 
 ```bash
 git clone https://github.com/EIP-TEK89/trio-signo-fullstack.git
 cd trio-signo-fullstack
 ```
 
-# Install dependencies
+## Install dependencies
 
-## Front-End
+### Front-End
 
 ```bash
 cd trio-signo-front
 npm install
 ```
 
-## Back-End
+### Back-End
 
 ```bash
 cd trio-signo-back
 npm install
 ```
 
-# Configure the database
+## Configure the database
 
 Configure PostgreSQL with a specific user and database.
 
@@ -38,7 +38,7 @@ Create a `.env` file in the backend folder with the following information:
 DATABASE_URL=postgresql://user:password@localhost:5432/signify
 ```
 
-# Start the project
+## Start the project
 
 ```bash
 sudo docker compose build
