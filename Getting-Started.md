@@ -1,10 +1,10 @@
 ## Content
 
-1. [Clone the repository]()
-2. [Refresh submodule]()
-3. [Install dependencies]()
-4. [Configure the database]()
-5. [Start the project]()
+1. [Clone the repository](#clone-the-repository)
+2. [Refresh submodule](#refresh-submodule)
+3. [Install dependencies](#install-dependencies)
+4. [Configure the database](#configure-the-database)
+5. [Start the project](#start-the-project)
 
 ## Clone the repository
 
