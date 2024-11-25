@@ -2,11 +2,11 @@
 
 LOGO
 
-1. [What Is Signify?](https://github.com/EIP-TEK89/trio-signo-fullstack/wiki#what)
-2. [What Is Signify For?](https://github.com/EIP-TEK89/trio-signo-fullstack/wiki#purpose)
-3. [What Problem Does Signify Solve?](https://github.com/EIP-TEK89/trio-signo-fullstack/wiki#problem)
-4. [What Design Principles Underlie Signify?](https://github.com/EIP-TEK89/trio-signo-fullstack/wiki#principles)
-5. [How Does Signify Accomplish Its Goals?](https://github.com/EIP-TEK89/trio-signo-fullstack/wiki#how)
+1. [What Is Signify?](#what-is-signify)
+2. [What Is Signify For?](#what-is-signify-for)
+3. [What Problem Does Signify Solve?](#what-problem-does-signify-solve)
+4. [What Design Principles Underlie Signify?](#what-design-principles-underlie-signify)
+5. [How Does Signify Accomplish Its Goals?](#how-does-signify-accomplish-its-goals)
 
 ## What Is Signify?  
 **Signify** is an innovative platform designed for learning French Sign Language (LSF). Its mission is to make this learning process accessible, interactive, and engaging for a wide audience, including individuals with hearing impairments, their caregivers, and anyone curious about learning a new language. By leveraging gamification and artificial intelligence (AI), Signify ensures an enjoyable, user-friendly experience for all learners.
