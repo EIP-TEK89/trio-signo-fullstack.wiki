@@ -1,10 +1,18 @@
-### Writing E2E Tests with Playwright  
+## Table of Contents
 
-This guide explains how to write and run an end-to-end (E2E) test for the Signify front-end using **Playwright**.
+1. [Front-end](#front-end)  
+   - [Basic Setup](#basic-setup)  
+   - [Writing a Test](#writing-a-test)  
+   - [Running Tests](#running-tests)  
+   - [Tips for Writing Tests](#tips-for-writing-tests)  
+2. [Back-end](#back-end)  
+3. [IA (Artificial Intelligence)](#ia)
 
----
 
-### 1. **Basic Setup**  
+
+## Front-end
+
+### 1. Basic Setup
 
 #### Import Playwright Functions  
 Start by importing the necessary functions:  
@@ -26,9 +34,9 @@ test('test name', async ({ page }) => {
 });
 ```
 
----
 
-### 2. **Writing a Test**  
+
+### 2. Writing a Test
 
 #### Example 1: Check if the Title is Visible  
 This test verifies that the "Signify" title appears on the homepage.  
@@ -59,48 +67,98 @@ test('form validation error', async ({ page }) => {
 });
 ```
 
----
 
-### 3. **Running Tests**  
 
-To run all tests:  
-```bash
-npx playwright test
-```
+### 3. Running Tests  
 
-To run a specific test file:  
-```bash
-npx playwright test tests/file-name.spec.ts
-```
+- To run all tests:  
+  ```bash
+  npx playwright test
+  ```
 
-To debug tests with a visible browser:  
-```bash
-npx playwright test --headed --debug
-```
+- To run a specific test file:  
+  ```bash
+  npx playwright test tests/file-name.spec.ts
+  ```
 
----
+- To debug tests with a visible browser:  
+  ```bash
+  npx playwright test --headed --debug
+  ```
 
-### 4. **Tips for Writing Tests**  
+
+
+### 4. Tips for Writing Tests
 
 - **Use Meaningful Test Names**: Clearly describe what each test checks.  
 - **Focus on Accessibility**: Use selectors like `getByRole` or `getByText`.  
 - **Keep Tests Short**: Focus each test on one behavior or feature.  
 - **Debugging**: Use Playwright's debug tools (`--debug`) to inspect selectors and interactions.  
 
-By following this guide, you can write reliable tests to ensure the Signify front-end performs as expected.
 
-## 🧪 Running Tests
 
-#### Front-End
+## Back-end
 
-```bash
-cd trio-signo-front
-npm test
-```
+The back-end of Signify powers the platform's core functionalities, such as data storage, API handling, and user authentication.
 
-#### Back-End
+### Development Setup
 
-```bash
-cd trio-signo-back
-npm test
-```
+1. **Navigate to the Back-End Folder**:  
+   ```bash
+   cd trio-signo-back
+   ```
+
+2. **Install Dependencies**:  
+   ```bash
+   npm install
+   ```
+
+3. **Database Configuration**:  
+   Create a `.env` file with the following content to configure your PostgreSQL database:  
+   ```env
+   DATABASE_URL=postgresql://user:password@localhost:5432/signify
+   ```
+
+4. **Run Tests**:  
+   Execute tests to verify the functionality:  
+   ```bash
+   npm test
+   ```
+
+
+
+## IA (Artificial Intelligence)
+
+Signify leverages artificial intelligence to enhance the learning experience by providing real-time sign language recognition and personalized feedback.
+
+### AI Features
+
+1. **Sign Recognition**:  
+   The AI model, built using PyTorch, can recognize and analyze signs made by users in real-time.  
+
+2. **Gamified Feedback**:  
+   The AI assesses user performance and provides immediate feedback, encouraging engagement.
+
+3. **Adaptive Learning**:  
+   The system tracks user progress and adapts the difficulty level accordingly.  
+
+---
+
+### Development Setup for AI
+
+1. **Install AI Dependencies**:  
+   Ensure you have Python installed along with required libraries:  
+   ```bash
+   pip install torch torchvision
+   ```
+
+2. **Load Pre-trained Models**:  
+   Download or train a model for sign language recognition. Example script to load a model:  
+   ```python
+   import torch
+   model = torch.load('model/signify_model.pt')
+   model.eval()
+   ```
+
+3. **Testing the AI System**:  
+   Run the test
