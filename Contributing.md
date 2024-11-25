@@ -1,6 +1,19 @@
-# Contributing to the Signify Project
+## Content
 
-Thank you for your interest in contributing to **Signify**! This guide will help you get started.
+1. [How to Contribute](#how-to-contribute)  
+   - [Fork the Repository](#1-fork-the-repository)  
+   - [Clone the Repository](#2-clone-the-repository)  
+   - [Create a Branch](#3-create-a-branch)  
+   - [Make Changes](#4-make-changes)  
+   - [Commit Your Changes](#5-commit-your-changes)  
+   - [Push the Branch](#6-push-the-branch)  
+   - [Open a Pull Request](#7-open-a-pull-request)  
+   - [Respond to Comments](#8-respond-to-comments)  
+2. [Guidelines to Follow](#guidelines-to-follow)  
+   - [Tests](#tests)  
+   - [Code Style](#code-style)  
+   - [Clear and Explicit Commits](#clear-and-explicit-commits)  
+3. [Issues and Questions](#issues-and-questions)
 
 ## How to Contribute
 
@@ -84,7 +97,6 @@ On GitHub, go to your forked repository and click on the "Compare & pull request
 
 The maintainers of **Signify** will review your pull request. If changes are requested, make sure to address them and update your pull request.
 
----
 
 ## Guidelines to Follow
 
@@ -105,8 +117,152 @@ The maintainers of **Signify** will review your pull request. If changes are req
 
 ## Issues and Questions
 
-If you have questions or encounter any problems, feel free to open an issue on GitHub or contact us via our [contact page](./CONTACT.md).
-
----
+If you have questions or encounter any problems, feel free to open an issue on GitHub.
 
 Thank you again for your contributions! We appreciate your support in improving **Signify**.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
