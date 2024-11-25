@@ -1,3 +1,5 @@
+## Content
+
 LOGO
 
 1. [What Is Signify?](https://github.com/EIP-TEK89/trio-signo-fullstack/wiki#what)
@@ -43,11 +45,3 @@ Signify achieves its objectives through:
 5. **Free and Freemium Model**: Making the core learning experience free while offering advanced features through a premium subscription.  
 
 These components collectively create a dynamic, enjoyable, and effective learning platform for all users. 
-
-## 🚢 Deployment
-
-To be documented.
-
-## 👥 Contributing
-
-The steps for contributing to the project are described in the wiki [CONTRIBUTING](Contributing).
