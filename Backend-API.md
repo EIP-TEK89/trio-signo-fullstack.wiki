@@ -45,16 +45,16 @@ Endpoint: `/units`
 ### Description
 List all available units
 ### Request
-#### Header
+**Header**
 ```json
 {
    "Authorization": "Bearer <your-jwt-token>"
 }
 ```
-#### Body
+**Body**
 *None*
 ### Response
-#### 200
+**200**
 ```json
 [
     {
@@ -65,7 +65,7 @@ List all available units
     ...
 ]
 ```
-#### 401
+**401**
 
 ## List lessons
 Method: **GET**
@@ -73,16 +73,16 @@ Endpoint: `/units/{unit_id}`
 ### Description
 List every lesson in the unit
 ### Request
-#### Header
+**Header**
 ```json
 {
    "Authorization": "Bearer <your-jwt-token>"
 }
 ```
-#### Body
+**Body**
 *None*
 ### Response
-#### 200
+**200**
 ```json
 [
     {
@@ -93,7 +93,7 @@ List every lesson in the unit
     ...
 ]
 ```
-#### 401
+**401**
 
 ## Get lessons
 Method: **GET**
@@ -101,16 +101,16 @@ Endpoint: `/units/{unit_id}/{lesson_id}`
 ### Description
 Retrieve every exercices of the lesson
 ### Request
-#### Header
+**Header**
 ```json
 {
    "Authorization": "Bearer <your-jwt-token>"
 }
 ```
-#### Body
+**Body**
 *None*
 ### Response
-#### 200
+**200**
 ```json
 {
     info: {
@@ -126,7 +126,7 @@ Retrieve every exercices of the lesson
     ]
 }
 ```
-#### 401
+**401**
 ### "exercices.[\*].data" possible format:
 Type: **Instruction**
 
@@ -208,18 +208,18 @@ Endpoint: `/units/{unit_id}/{lesson_id}`
 ### Description
 Inform the server the lesson has been completed
 ### Request
-#### Header
+**Header**
 ```json
 {
    "Authorization": "Bearer <your-jwt-token>"
 }
 ```
-#### Body
+**Body**
 *None*
 ### Response
-#### 200
+**200**
 
-#### 401
+**401**
 
 
 ## AI
