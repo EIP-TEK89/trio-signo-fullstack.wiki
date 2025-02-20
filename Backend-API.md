@@ -41,6 +41,7 @@ If run locally on your computer the url will most likely be http://localhost:300
 
 ## List units
 Method: **GET**
+
 Endpoint: `/units`
 ### Description
 List all available units
@@ -54,7 +55,7 @@ List all available units
 **Body**
 *None*
 ### Response
-**200**
+- **200**
 ```json
 [
     {
@@ -65,10 +66,11 @@ List all available units
     ...
 ]
 ```
-**401**
+- **401**
 
 ## List lessons
 Method: **GET**
+
 Endpoint: `/units/{unit_id}`
 ### Description
 List every lesson in the unit
@@ -82,7 +84,7 @@ List every lesson in the unit
 **Body**
 *None*
 ### Response
-**200**
+- **200**
 ```json
 [
     {
@@ -93,10 +95,11 @@ List every lesson in the unit
     ...
 ]
 ```
-**401**
+- **401**
 
 ## Get lessons
 Method: **GET**
+
 Endpoint: `/units/{unit_id}/{lesson_id}`
 ### Description
 Retrieve every exercices of the lesson
@@ -110,7 +113,7 @@ Retrieve every exercices of the lesson
 **Body**
 *None*
 ### Response
-**200**
+- **200**
 ```json
 {
     info: {
@@ -126,7 +129,7 @@ Retrieve every exercices of the lesson
     ]
 }
 ```
-**401**
+- **401**
 ### "exercices.[\*].data" possible format:
 Type: **Instruction**
 
@@ -204,6 +207,7 @@ Description: When from the name of a sign you do it
 
 ## Complete lesson
 Method: **POST**
+
 Endpoint: `/units/{unit_id}/{lesson_id}`
 ### Description
 Inform the server the lesson has been completed
@@ -217,9 +221,8 @@ Inform the server the lesson has been completed
 **Body**
 *None*
 ### Response
-**200**
-
-**401**
+- **200**
+- **401**
 
 
 ## AI
