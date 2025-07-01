@@ -8,18 +8,18 @@ The following code is a minimal and straight forward implementation of the sign 
 It only recognizes the sign, no video feedback, no overdraw of the body tracking.
 ```ts
 import { SignRecognizer } from "triosigno-lib";
-import { OnnxRunnerWeb } from "triosigno-web"; // Add this line ONLY if you use the lib for a web app
-import { OnnxRunnerMobile } from "triosigno-mobile"; // Add this line ONLY if you use the lib for a mobile app
+import { OnnxRunnerWeb, MediapipeRunnerWeb } from "triosigno-web"; // Add this line ONLY if you use the lib for a web app
+import { OnnxRunnerMobile, MediapipeRunnerMobile } from "triosigno-mobile"; // Add this line ONLY if you use the lib for a mobile app
 
-const signRecognizer = new SignRecognizer(new OnnxRunnerWeb(), "url/or/path/to/the/model"); // Add this line ONLY if you use the lib for a web app
-const signRecognizer = new SignRecognizer(new OnnxRunnerMobile(), "url/or/path/to/the/model"); // Add this line ONLY if you use the lib for a mobile app
+const signRecognizer = new SignRecognizer(new OnnxRunnerWeb("model/url"), MediapipeRunnerWeb()); // Add this line ONLY if you use the lib for a web app
+const signRecognizer = new SignRecognizer(new OnnxRunnerMobile("model/url"), MediapipeRunnerMobile()); // Add this line ONLY if you use the lib for a mobile app
 
 function recognize_sign() {
   // We create a non-blocking loop to not just fetch first frame and freeze.
   const frame: HTMLVideoElement | null; // The SignRecognizer class takes a video stream and attempt to recognize a sign on it.
   if (frame) {
     const result: ModelsPredictions = signRecognizer.predict(frame); // Process the image and find the sign on it, if any.
-    // Process the data the way you want. 
+    // Process the data the way you want.
   }
   requestAnimationFrame(recognize_sign); // Loop the function
 }
@@ -29,11 +29,12 @@ recognize_sign()
 Additionally, if you wish to render on a `canva` the image with the tracking of the user body parts you can implement this. (Make sure to adapt this code to your framework)
 ```ts
 import { drawHandLandmarkerResult, SignRecognizer } from "triosigno-lib";
-import { OnnxRunnerWeb } from "triosigno-web"; // Add this line ONLY if you use the lib for a web app
-import { OnnxRunnerMobile } from "triosigno-mobile"; // Add this line ONLY if you use the lib for a mobile app
+import { OnnxRunnerWeb, MediapipeRunnerWeb } from "triosigno-web"; // Add this line ONLY if you use the lib for a web app
+import { OnnxRunnerMobile, MediapipeRunnerMobile } from "triosigno-mobile"; // Add this line ONLY if you use the lib for a mobile app
 
-const signRecognizer = new SignRecognizer(new OnnxRunnerWeb(), "url/or/path/to/the/model"); // Add this line ONLY if you use the lib for a web app
-const signRecognizer = new SignRecognizer(new OnnxRunnerMobile(), "url/or/path/to/the/model"); // Add this line ONLY if you use the lib for a mobile app
+const signRecognizer = new SignRecognizer(new OnnxRunnerWeb("model/url"), MediapipeRunnerWeb()); // Add this line ONLY if you use the lib for a web app
+const signRecognizer = new SignRecognizer(new OnnxRunnerMobile("model/url"), MediapipeRunnerMobile()); // Add this line ONLY if you use the lib for a mobile app
+
 
 // Make sure you have a canvas html object defined in your html code.
 const canvas: HTMLCanvasElement = document.getElementById("canvas") as HTMLCanvasElement
@@ -79,5 +80,3 @@ interface LandmarkData {
   face: FaceLandmarkerResult | null; // /!\ Not yet implemented
 }
 ```
-
-
